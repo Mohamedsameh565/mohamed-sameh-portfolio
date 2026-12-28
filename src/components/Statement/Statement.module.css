@@ -1,0 +1,80 @@
+.statement {
+  height: 340vh;
+  padding: 0;
+}
+
+.stage {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.scene {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-inline: 6%;
+  opacity: 0;
+  transform: translateY(46px) scale(0.98);
+  transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.scene.active {
+  opacity: 1;
+  transform: none;
+}
+
+.kicker {
+  color: var(--orange);
+  font-weight: 800;
+  letter-spacing: 0.42em;
+  text-indent: 0.42em;
+  font-size: 0.82rem;
+  margin-bottom: 22px;
+}
+
+.lines {
+  display: grid;
+  font-size: clamp(2.6rem, 9.5vw, 6.8rem);
+  font-weight: 900;
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.accent {
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.dots {
+  position: absolute;
+  bottom: 44px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+}
+
+.dots span {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.22);
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.dots .dotActive {
+  background: var(--orange);
+  transform: scale(1.35);
+}
