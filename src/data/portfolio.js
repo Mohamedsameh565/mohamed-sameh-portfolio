@@ -1,6 +1,7 @@
 import motohubCover from '../assets/motohub-cover.jpg';
 import beitHomeCover from '../assets/beit-home-cover.jpg';
 import twelfthCover from '../assets/twelfth-cover.jpg';
+import saffronCover from '../assets/saffron-cover.jpg';
 
 export const roles = ['React Developer', 'Front-End Developer', 'UI Builder'];
 
@@ -137,6 +138,24 @@ export const projects = [
     coverAlt: 'TWELFTH football kit store homepage with three classic shirts',
     live: 'https://twelfth-tau.vercel.app',
     github: 'https://github.com/Mohamedsameh565/twelfth',
+  },
+  {
+    id: 'saffron',
+    name: 'SAFFRON',
+    tagline: 'Dark restaurant website concept',
+    description:
+      'A concept restaurant site in charcoal, deep green and saffron orange: a menu with category filters and search, a cart that survives a reload, and a table reservation form with validation — all in a responsive dark design.',
+    features: [
+      'Menu category filters and search working together',
+      'Cart persisted in localStorage',
+      'Table reservation form with validation',
+      'Responsive dark design in charcoal, deep green and saffron orange',
+    ],
+    tech: ['React', 'Vite', 'React Router', 'CSS Modules'],
+    cover: saffronCover,
+    coverAlt: 'SAFFRON restaurant homepage with a plated dish and reserve-a-table button',
+    live: 'https://saffron-restaurant-iota.vercel.app',
+    github: 'https://github.com/Mohamedsameh565/restaurent',
   },
 ];
 

@@ -13,7 +13,8 @@ export default function About() {
             <p>
               I am a front-end developer focused on <strong>React</strong>. I build complete
               sites on my own — a motorcycle store, a property catalogue, a football kit
-              store concept — and I would rather show the work live than describe it.
+              store concept, a restaurant site — and I would rather show the work live than
+              describe it.
             </p>
             <p>
               My way of working is simple: every component in its own file, with its own CSS

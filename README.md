@@ -2,7 +2,7 @@
 
 Personal portfolio of **Mohamed Sameh**, a React front-end developer. Dark,
 orange-accent design with an intro loader, typing role rotator, scroll-driven
-statement section, skills, services, three live projects with detail modals,
+statement section, skills, services, four live projects with detail modals,
 training & education, and contact cards.
 
 Live projects featured:
@@ -10,6 +10,7 @@ Live projects featured:
 - **MOTOHUB** — motorcycle store · https://moto-hub-store.vercel.app
 - **beit-home** — property catalogue · https://beit-home-vnrv.vercel.app
 - **TWELFTH** — football kit store concept · https://twelfth-tau.vercel.app
+- **SAFFRON** — dark restaurant website concept · https://saffron-restaurant-iota.vercel.app
 
 ## Tech stack
 
@@ -74,7 +75,8 @@ index.html                 # title, meta description, favicon
   name) — the Download CV button points at it.
 - **Photo:** replace `src/assets/portrait.jpg`.
 - **Project covers:** replace `src/assets/motohub-cover.jpg`,
-  `src/assets/beit-home-cover.jpg`, or `src/assets/twelfth-cover.jpg`.
+  `src/assets/beit-home-cover.jpg`, `src/assets/twelfth-cover.jpg`, or
+  `src/assets/saffron-cover.jpg`.
 - **Text, links, skills, services:** edit `src/data/portfolio.js` — projects,
   skills, services, socials and contact cards all live there.
 - **Colors:** edit the CSS variables at the top of `src/index.css`

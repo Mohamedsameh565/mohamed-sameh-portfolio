@@ -74,7 +74,7 @@ export default function Projects() {
   return (
     <section id="projects">
       <div className="container">
-        <SectionTitle subtitle="Three live projects. The cover is the real homepage — open one and look inside.">
+        <SectionTitle subtitle="Four live projects. The cover is the real homepage — open one and look inside.">
           My Projects
         </SectionTitle>
 
